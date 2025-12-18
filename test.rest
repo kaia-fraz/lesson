@@ -1,0 +1,24 @@
+### main pageg
+GET http://localhost:3000/
+
+### test post to /user
+POST http://localhost:3000/
+Content-Type: application/json
+
+{
+    "firstname": "Alice",
+    "lastName": "Jones",
+    "username": "AliceJones",
+    "password": "pass",
+}
+
+### pie request
+GET http://localhost:3000/applepie/10
+
+### class 
+GET http://localhost:3000/currenttime/:9am-:5am
+
+### text 
+GET http://localhost:3000/text
+
+### 
